@@ -7,7 +7,7 @@ body{
      font-family: "Barlow Semi Condensed", sans-serif;
 }
 .container{
-    width:70%;
+    width:75%;
     margin:4% auto;
     display:grid;
     grid-template-columns: 1fr 0.1fr 1fr 0.1fr 1fr 0.1fr 1fr;
@@ -61,11 +61,11 @@ background-color: hsl(219, 29%, 14%);
 .blk1,.blk2,.blk3,.blk4,.blk5{
     box-shadow: 1px 1px 6px 1px hsl(217, 19%, 35%);
     border-radius: 5px;
-    padding:15px 20px;
+    padding:10px 20px;
 }
 
 .heading{
-    font-size: 20px;
+    font-size: 18px;
 }
 
 .profile{
