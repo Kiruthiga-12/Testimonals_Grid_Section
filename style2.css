@@ -1,0 +1,93 @@
+body{
+    margin:0;
+    padding:0;
+    overflow: hidden;
+    background-color: hsl(214, 17%, 92%);
+    font-size: 13px;
+     font-family: "Barlow Semi Condensed", sans-serif;
+}
+.container{
+    width:80%;
+    margin:4% auto;
+    display:grid;
+    grid-template-columns: 1fr 10px 1fr 10px 1fr 10px 1fr;
+    grid-template-rows: 1fr 10px 1fr;
+    
+}
+
+.blk1{
+grid-column: 1/4;
+grid-row: 1/2;
+background-color: hsl(263, 55%, 52%);
+background-image: url('images/bg-pattern-quotation.svg');
+background-position: 25vw 0vw;
+background-repeat: no-repeat;
+background-size: 6vw;
+background-origin: content-box;
+background-attachment: sticky;
+}
+.blk2{
+grid-column: 5/6;
+grid-row: 1/2;
+background-color: hsl(217, 19%, 35%);
+}
+.blk3{
+grid-column: 7/8;
+grid-row: 1/4;
+background-color: hsl(0, 0%, 100%);
+}
+.blk4{
+grid-column: 1/2;
+grid-row: 3/4;
+background-color: hsl(0, 0%, 100%);
+}
+.blk5{
+grid-column: 3/6;
+grid-row: 3/4;
+background-color: hsl(219, 29%, 14%);
+}
+
+.blk1,.blk2,.blk5{
+    color:hsl(0, 0%, 100%);
+}
+.paragraph,.status{
+   opacity: 0.6;
+   line-height: 1.2;
+}
+.blk3,.blk4{
+    color:hsl(219, 29%, 14%)
+}
+
+.blk1,.blk2,.blk3,.blk4,.blk5{
+    box-shadow: 1px 1px 6px 1px hsl(217, 19%, 35%);
+    border-radius: 5px;
+    padding:10px 20px;
+}
+
+.heading{
+    font-size: 12px;
+}
+
+.profile{
+    display:flex;
+    align-items: center;
+}
+
+.pic{
+    border-radius: 50%;
+    width:35px;
+    height: 35px;
+}
+.details{
+    flex:11;
+}
+
+.blk1 img,.blk5 img{
+outline: 2px solid hsl(264, 82%, 80%);
+}
+.paragraph{
+    font-size: 10px;
+}
+.name,.status{
+font-size: 10px;
+}
